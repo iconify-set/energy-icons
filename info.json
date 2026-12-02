@@ -1,0 +1,27 @@
+{
+    "prefix": "energy-icons",
+    "name": "Energy Icons",
+    "total": 8252,
+    "author": {
+        "name": "Sam Passmore",
+        "url": "https://github.com/Sam-r-passmore/energy-icons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/Sam-r-passmore/energy-icons/blob/main/LICENSE"
+    },
+    "samples": [
+        "hex-key-48",
+        "bookmark-48",
+        "brackets-48",
+        "check-48",
+        "parallelogram-48",
+        "loader-2-48"
+    ],
+    "category": "UI Other / Mixed Grid",
+    "tags": [
+        "Has Padding"
+    ],
+    "palette": false
+}
